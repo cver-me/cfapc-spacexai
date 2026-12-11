@@ -1,0 +1,12 @@
+{
+  "name": "cosa-faccio-a-piacenza",
+  "version": "1.3.1",
+  "description": "Search and get recommendations for public events in Piacenza, Italy: concerts, exhibitions, theatre, festivals and family events, from the editors of cosafaccioapiacenza.it.",
+  "author": {
+    "name": "Cosa Faccio a Piacenza",
+    "email": "info@cosafaccioapiacenza.it"
+  },
+  "homepage": "https://mcp.cosafaccioapiacenza.it/",
+  "keywords": ["events", "piacenza", "italy", "local", "eventi", "mcp"],
+  "logo": "assets/logo.png"
+}
